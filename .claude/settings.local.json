@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/contr/Desktop/MustardAI/Claude_AI_ECOSYSTEM/Claude_AI_EcoSystems_Application/Week_1_and_2/Gaja_Plumbing_Site -type f \\\\\\(-name *.html -o -name *.css -o -name *.js -o -name *.md -o -name *.json -o -name *.txt \\\\\\))",
+      "Bash(cd:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
